@@ -18,7 +18,7 @@
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
 <script>document.documentElement.classList.remove('no-js')</script>
-<style>details.fold{border-top:1px solid rgba(255,255,255,.12)}details.fold>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:1100px;margin:0 auto;padding:22px 24px;font-size:20px;font-weight:700}details.fold>summary::-webkit-details-marker{display:none}details.fold>summary::after{content:"+";font-size:28px;line-height:1}details.fold[open]>summary::after{content:"\2212"}details.fold>section{padding-top:20px!important}</style><style>details.fold>summary{position:static;padding:22px 24px}details.fold>summary::after{position:static;width:auto;height:auto;border:0;transform:none!important}.devs{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:18px;margin-top:28px}.devs img{height:auto;border:6px solid #000;border-radius:18px}.devs .d{width:100%;max-width:820px}.devs .t{width:44%;max-width:300px}.devs .m{width:24%;max-width:170px}</style></head>
+<style>details.fold{border-top:1px solid rgba(255,255,255,.12)}details.fold>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:1100px;margin:0 auto;padding:22px 24px;font-size:20px;font-weight:700}details.fold>summary::-webkit-details-marker{display:none}details.fold>summary::after{content:"+";font-size:28px;line-height:1}details.fold[open]>summary::after{content:"\2212"}details.fold>section{padding-top:20px!important}</style><style>details.fold>summary{position:static;padding:22px 24px}details.fold>summary::after{position:static;width:auto;height:auto;border:0;transform:none!important}</style></head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 
@@ -80,7 +80,7 @@
       <div class="hero-actions rv d3">
         <a class="btn primary" href="https://pesanamibia.abrdns.com/royalstay/">Create your account
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn ghost" href="https://pesanamibia.abrdns.com/royalstay/">Open and install the app</a>
+        <button class="btn ghost" type="button" data-install>Install the app</button>
         <a class="btn ghost" href="#demo">Try it live</a>
       </div>
       <p class="fine rv d3">Works on your phone, tablet and computer. Try it with sample rooms first.</p>
@@ -93,7 +93,7 @@
         <div class="bar"><i></i><i></i><i></i><span>Finance and management</span></div>
         <img src="img/dashboard.webp" width="1800" height="1125" alt="The management dashboard showing revenue, occupancy, in house guests and trends for a lodge.">
       </div>
-      <div class="phone"><img src="img/phone-dashboard.webp" width="780" height="1600" alt="The same dashboard on a phone."></div>
+      <div class="phone"><img src="img/phone-dashboard.webp" width="780" height="1688" alt="The same dashboard on a phone."></div>
     </div>
   </div>
 </section>
@@ -142,9 +142,13 @@
         <p>See who is in, who arrives and which room is free on a colour coded calendar. Book a guest in one form, or click an empty night.</p>
         <ul class="ticks">
           <li><svg><use href="#i-check"/></svg> Calendar with occupancy for each day</li>
+          <li><svg><use href="#i-check"/></svg> Auto assign rooms, with a reason for each one</li>
+          <li><svg><use href="#i-check"/></svg> Waiting list that offers a room the moment one frees up</li>
           <li><svg><use href="#i-check"/></svg> Guest profiles with stays, preferences and notes</li>
+          <li><svg><use href="#i-check"/></svg> Online check in: guests fill in their details from their own phone</li>
         </ul>
       </div>
+      <div class="shot rv d1"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Calendar</span></div><img loading="lazy" src="img/calendar.webp" width="1800" height="1125" alt="The calendar: every room by night, with bookings in colour and occupancy for each day."></div></div>
     </div>
 
     <div class="row flip">
@@ -159,6 +163,7 @@
           <li><svg><use href="#i-check"/></svg> Cash, card, EFT or room charge, recorded on one bill</li>
         </ul>
       </div>
+      <div class="shot rv d1"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Point of sale</span></div><img loading="lazy" src="img/pos.webp" width="1800" height="1125" alt="The restaurant point of sale with the menu, the current order and payment choices."></div></div>
     </div>
 
     <div class="row">
@@ -173,6 +178,7 @@
           <li><svg><use href="#i-check"/></svg> Prints on one clean A4 page</li>
         </ul>
       </div>
+      <div class="shot rv d1"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Create documents</span></div><img loading="lazy" src="img/create-docs.webp" width="1800" height="1125" alt="The Create documents page with invoice, receipt, guest statement and report choices."></div></div>
     </div>
 
     <div class="row flip">
@@ -187,20 +193,44 @@
           <li><svg><use href="#i-check"/></svg> Bring in your old lists from a spreadsheet</li>
         </ul>
       </div>
+      <div class="shot rv d1"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Stock</span></div><img loading="lazy" src="img/stock.webp" width="1800" height="1125" alt="The stock page showing items on hand, days left and suggested orders."></div></div>
     </div>
   </div>
 </section>
 </details>
 
 <!-- ===================================================== gallery -->
-<section class="pad" id="see" style="padding-top:0"><div class="wrap" style="text-align:center"><h2>Desktop, tablet and phone.</h2>
-<div class="devs"><img class="d" loading="lazy" src="img/dashboard.webp" width="1800" height="1125" alt="RoyalStay dashboard on a desktop"><img class="t" loading="lazy" src="img/tablet-dashboard.webp" width="900" height="1200" alt="RoyalStay dashboard on a tablet"><img class="m" loading="lazy" src="img/phone-dashboard.webp" width="780" height="1600" alt="RoyalStay dashboard on a phone"></div></div></section>
+<details class="fold"><summary>A look inside</summary>
+<section class="pad" id="see" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center rv">
+      <span class="kicker">A look inside</span>
+      <h2>Clear screens your whole team can use.</h2>
+      <p>Large buttons, plain words and the same layout on every device.</p>
+    </div>
+    <div class="tabs rv" role="tablist" aria-label="Screens">
+      <button class="tab" role="tab" aria-selected="true" data-p="g1">Reservations</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="g2">Room board</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="g3">Guests</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="g4">Tables</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="g5">Reception</button>
+    </div>
+    <div class="gallery rv d1">
+      <figure class="pane on" id="g1" role="tabpanel" style="margin:0"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Reservations</span></div><img loading="lazy" src="img/reservations.webp" width="1800" height="1125" alt="The reservations list with check in and check out buttons."></div><figcaption>Check guests in and out with one press, and see what each stay is worth.</figcaption></figure>
+      <figure class="pane" id="g2" role="tabpanel" style="margin:0"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Room board</span></div><img loading="lazy" src="img/roomboard.webp" width="1800" height="1125" alt="The room board showing every room and its status."></div><figcaption>Every room and its status. Add new rooms in seconds, even a whole range like 101 to 110.</figcaption></figure>
+      <figure class="pane" id="g3" role="tabpanel" style="margin:0"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Guests</span></div><img loading="lazy" src="img/guests.webp" width="1800" height="1125" alt="The guest list with contact details and stays."></div><figcaption>Know your regulars: their stays, spend, likes and notes.</figcaption></figure>
+      <figure class="pane" id="g4" role="tabpanel" style="margin:0"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Tables</span></div><img loading="lazy" src="img/tables.webp" width="1800" height="1125" alt="The restaurant tables page."></div><figcaption>Set up your sections and tables, then watch each one from order to bill.</figcaption></figure>
+      <figure class="pane" id="g5" role="tabpanel" style="margin:0"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Reception</span></div><img loading="lazy" src="img/reception.webp" width="1800" height="1125" alt="The reception dashboard."></div><figcaption>The front desk starts the day with what matters: arrivals, departures and rooms to clean.</figcaption></figure>
+    </div>
+  </div>
+</section>
+</details>
 
 <!-- ===================================================== Max -->
 <details class="fold"><summary>Meet Max, the assistant</summary>
 <section class="pad max" id="max">
   <div class="wrap max-grid">
-    <div class="rv in">
+    <div class="rv">
       <span class="kicker">Meet Max</span>
       <h2 style="font-size:clamp(32px,4.4vw,52px);font-weight:800;margin:14px 0 16px">An assistant that does the typing, and asks before it acts.</h2>
       <p style="color:var(--mute);font-size:19px">Tell Max what you need in plain words. It looks things up, prepares the work and shows you each step. Nothing changes until you press <b style="color:#fff">Confirm</b>.</p>
@@ -278,31 +308,31 @@
       <div class="get-copy">
         <span class="kicker">Get the app</span>
         <h2>Install it on your phone, tablet or computer.</h2>
-        <p>No app store and no big download. It installs straight from the app page in your browser, opens full screen with its own icon, keeps working when the internet drops, and is always the latest version.</p>
+        <p>No app store and no big download. It installs straight from your browser, opens full screen with its own icon, keeps working when the internet drops, and is always the latest version.</p>
         <div class="get-actions">
-          <a class="btn primary" href="https://pesanamibia.abrdns.com/royalstay/">
+          <button class="btn primary" type="button" data-install id="installBtn">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v12M7 11l5 5 5-5M4.5 20.5h15"/></svg>
-            <span>Open and install the app</span></a>
+            <span data-install-label>Install the app</span></button>
           <a class="btn ghost" href="https://pesanamibia.abrdns.com/royalstay/">Or open it in the browser</a>
         </div>
         <p class="get-status" id="installStatus" role="status" aria-live="polite"></p>
-        <p class="fine">It is not on the App Store or Google Play yet. It installs from the app page.</p>
+        <p class="fine">It is not on the App Store or Google Play yet. It installs from this page.</p>
       </div>
       <div class="get-qr">
-        <div class="qr"><img src="img/qr.svg" width="148" height="148" alt="QR code that opens the app on your phone" loading="lazy"></div>
+        <div class="qr"><img src="img/qr.svg" width="148" height="148" alt="QR code that opens this page on your phone" loading="lazy"></div>
         <b>On a computer?</b>
-        <span>Scan this with your phone's camera to open the app, then install it there.</span>
+        <span>Scan this with your phone's camera to install it there.</span>
       </div>
     </div>
     <div class="how-install">
       <div class="inst" data-os="android"><div class="ico"><svg><use href="#i-phone"/></svg></div><h3>Android</h3>
-        <ol><li>Open the app in <b>Chrome</b>.</li><li>Use the install button if you see one, or open the menu (three dots) and choose <b>Install app</b>.</li><li>Press <b>Install</b>. The icon appears on your home screen.</li></ol></div>
+        <ol><li>Open this page in <b>Chrome</b>.</li><li>Press <b>Install the app</b>, or open the menu (three dots) and choose <b>Install app</b>.</li><li>Press <b>Install</b>. The icon appears on your home screen.</li></ol></div>
       <div class="inst" data-os="ios"><div class="ico"><svg><use href="#i-phone"/></svg></div><h3>iPhone and iPad</h3>
-        <ol><li>Open the app in <b>Safari</b>.</li><li>Press the <b>Share</b> button (a square with an arrow).</li><li>Choose <b>Add to Home Screen</b>, then <b>Add</b>.</li></ol></div>
+        <ol><li>Open this page in <b>Safari</b>.</li><li>Press the <b>Share</b> button (a square with an arrow).</li><li>Choose <b>Add to Home Screen</b>, then <b>Add</b>.</li></ol></div>
       <div class="inst" data-os="desktop"><div class="ico"><svg><use href="#i-doc"/></svg></div><h3>Windows, Mac and Linux</h3>
-        <ol><li>Open the app in <b>Chrome</b> or <b>Edge</b>.</li><li>Use the install button if you see one, or the install icon at the right end of the address bar.</li><li>Press <b>Install</b>. It opens in its own window.</li></ol></div>
+        <ol><li>Open this page in <b>Chrome</b> or <b>Edge</b>.</li><li>Press <b>Install the app</b>, or the install icon at the right end of the address bar.</li><li>Press <b>Install</b>. It opens in its own window.</li></ol></div>
     </div>
-    <p class="legal" style="margin-top:22px">Opened this link from WhatsApp, Facebook or another app? Those can not install it. Open the app link in Chrome or Safari instead, using the menu or the copy link option.</p>
+    <p class="legal" style="margin-top:22px">Opened this link from WhatsApp, Facebook or another app? Those can not install it. Open the link in Chrome or Safari instead, using the menu or the copy link option.</p>
   </div>
 </section>
 
@@ -325,7 +355,7 @@
 
 <!-- ===================================================== trust -->
 <details class="fold"><summary>Who can do what</summary>
-<section data-f class="pad" style="padding-top:0">
+<section class="pad" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head center rv">
       <span class="kicker">Control and accountability</span>
@@ -352,8 +382,8 @@
     <div class="faq rv">
       <details><summary>What kind of business is it for?</summary><p>Lodges, guest houses, hotels, campsites and other places with rooms, a restaurant or a bar. You switch on only the departments you use.</p></details>
       <details><summary>Do I need internet all the time?</summary><p>No. The app is kept on your device, and recent pages and data stay available when the connection drops. Work done offline is sent when you are back online. Sending email or WhatsApp, and Max, need a connection.</p></details>
-      <details><summary>Which devices does it work on?</summary><p>Any modern phone, tablet or computer with a web browser. You can install it from the app page, so there is nothing to download from a store.</p></details>
-      <details><summary>How do I install it?</summary><p>Open the app in your browser and choose Install app from the menu. On an iPhone, use Safari, press Share and choose Add to Home Screen. It is not on the App Store or Google Play yet.</p></details>
+      <details><summary>Which devices does it work on?</summary><p>Any modern phone, tablet or computer with a web browser. You can install it from this page, so there is nothing to download from a store.</p></details>
+      <details><summary>How do I install it?</summary><p>Press "Install the app" on this page. On an iPhone, use Safari, press Share and choose Add to Home Screen. It is not on the App Store or Google Play yet.</p></details>
       <details><summary>Does Max change things on its own?</summary><p>No. Max prepares each step and shows it to you. It only happens when you press Confirm. Max can be wrong, so always check important figures on the page.</p></details>
       <details><summary>Can I send invoices and booking confirmations to guests?</summary><p>Yes, by email, WhatsApp or text message, once you connect your own sending accounts under Settings. Until then they wait in the Messages page for you to send by hand.</p></details>
       <details><summary>Does it handle tax and legal requirements?</summary><p>Bills show tax, and amounts are in NAD. What your business must record, charge and keep is to be confirmed with the relevant legal bodies, authorities and entities of Namibia and with your accountant. We do not claim approval by any authority.</p></details>
@@ -374,7 +404,7 @@
       <div class="hero-actions" style="margin:0">
         <a class="btn primary" href="https://pesanamibia.abrdns.com/royalstay/">Create your account</a>
         <a class="btn ghost" href="https://pesanamibia.abrdns.com/royalstay/">Sign in</a>
-        <a class="btn ghost" href="https://pesanamibia.abrdns.com/royalstay/">Open and install the app</a>
+        <button class="btn ghost" type="button" data-install>Install the app</button>
       </div>
     </div>
   </div>

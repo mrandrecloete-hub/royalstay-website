@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RoyalStay Intelligence | Run your whole property from one app</title>
+<title>RoyalStay Hospitality | Run your whole property from one app</title>
 <meta name="description" content="Reservations, front desk, restaurant, bar, housekeeping, stock and invoices in one app, with Max, an AI assistant that does the typing. Made for lodges, guest houses and hotels in Namibia.">
 <meta name="theme-color" content="#040a1a">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
-<meta property="og:title" content="RoyalStay Intelligence">
+<meta property="og:title" content="RoyalStay Hospitality">
 <meta property="og:description" content="Run your whole property from one app: bookings, front desk, restaurant, bar, stock, invoices and an AI assistant called Max.">
-<meta property="og:image" content="https://mrandrecloete-hub.github.io/royalstay-website/img/og.jpg">
+<meta property="og:image" content="https://mrandrecloete-hub.github.io/royalstay-website/img/og.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -18,7 +18,7 @@
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
 <script>document.documentElement.classList.remove('no-js')</script>
-</head>
+<style>details.fold{border-top:1px solid rgba(255,255,255,.12)}details.fold>summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:1100px;margin:0 auto;padding:22px 24px;font-size:20px;font-weight:700}details.fold>summary::-webkit-details-marker{display:none}details.fold>summary::after{content:"+";font-size:28px;line-height:1}details.fold[open]>summary::after{content:"\2212"}details.fold>section{padding-top:20px!important}</style><style>details.fold>summary{position:static;padding:22px 24px}details.fold>summary::after{position:static;width:auto;height:auto;border:0;transform:none!important}</style></head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 
@@ -46,9 +46,9 @@
 
 <header class="nav" id="nav">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="RoyalStay Intelligence, top of the page">
+    <a class="brand" href="#top" aria-label="RoyalStay Hospitality, top of the page">
       <img src="img/logo.png" alt="" width="40" height="40">
-      <span>RoyalStay<small>Intelligence</small></span>
+      <span>RoyalStay<small>Hospitality</small></span>
     </a>
     <nav class="links" id="links" aria-label="Main">
       <a href="#demo">Try it live</a>
@@ -61,8 +61,8 @@
       <a href="#faq">Questions</a>
     </nav>
     <div class="nav-cta">
-      <a class="btn ghost sm" href="https://royaltystay.abrdns.com/login">Sign in</a>
-      <a class="btn primary sm" href="https://royaltystay.abrdns.com/register">Create account</a>
+      <a class="btn ghost sm" href="https://pesanamibia.abrdns.com/royalstay/">Sign in</a>
+      <a class="btn primary sm" href="https://pesanamibia.abrdns.com/royalstay/">Create account</a>
       <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span></button>
     </div>
   </div>
@@ -79,7 +79,7 @@
       <h1 class="rv d1">Your property, <span class="grad">running itself</span> from one app.</h1>
       <p class="lead rv d2">Bookings, front desk, restaurant, bar, housekeeping, stock and invoices in one place. Plus Max, an AI assistant that does the typing while you look after your guests.</p>
       <div class="hero-actions rv d3">
-        <a class="btn primary" href="https://royaltystay.abrdns.com/register">Create your account
+        <a class="btn primary" href="https://pesanamibia.abrdns.com/royalstay/">Create your account
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <button class="btn ghost" type="button" data-install>Install the app</button>
         <a class="btn ghost" href="#demo">Try it live</a>
@@ -91,10 +91,10 @@
       <div class="chip one"><i>&#10003;</i> Room S301 checked in</div>
       <div class="chip two"><i>&#9993;</i> Invoice ready to send</div>
       <div class="browser">
-        <div class="bar"><i></i><i></i><i></i><span>Finance and management</span></div>
-        <img src="img/dashboard.webp" width="1800" height="1125" alt="The management dashboard showing revenue, occupancy, in house guests and trends for a lodge.">
+        <div class="bar"><i></i><i></i><i></i><span>Dashboard</span></div>
+        <img src="img/dashboard.webp?v=2" width="1800" height="1125" alt="The RoyalStay dashboard with today's takings, arrivals and rooms.">
       </div>
-      <div class="phone"><img src="img/phone-dashboard.webp" width="780" height="1688" alt="The same dashboard on a phone."></div>
+      <div class="phone"><img src="img/phone-dashboard.webp?v=2" width="780" height="1600" alt="The same dashboard on a phone."></div>
     </div>
   </div>
 </section>
@@ -113,6 +113,7 @@
 </div>
 
 <!-- ===================================================== live demo -->
+<details class="fold"><summary>Try a sample</summary>
 <section class="pad" id="demo" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head center rv">
@@ -120,11 +121,13 @@
       <h2>Use the app right here, right now.</h2>
       <p>Book a guest, check them in, take a restaurant order, or ask Max to do the steps for you. Watch the numbers change as you go.</p>
     </div>
-    <div class="demo rv d1" id="demoRoot"><noscript><img src="img/dashboard.webp" alt="The management dashboard of the app" width="1800" height="1125"></noscript></div>
+    <div class="demo rv d1" id="demoRoot"><noscript><img src="img/dashboard.webp?v=2" alt="The management dashboard of the app" width="1800" height="1125"></noscript></div>
   </div>
 </section>
+</details>
 
 <!-- ===================================================== features -->
+<details class="fold"><summary>Everything it does</summary>
 <section class="pad" id="features">
   <div class="wrap">
     <div class="sec-head center rv">
@@ -195,8 +198,10 @@
     </div>
   </div>
 </section>
+</details>
 
 <!-- ===================================================== gallery -->
+<details class="fold"><summary>A look inside</summary>
 <section class="pad" id="see" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head center rv">
@@ -216,12 +221,14 @@
       <figure class="pane" id="g2" role="tabpanel" style="margin:0"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Room board</span></div><img loading="lazy" src="img/roomboard.webp" width="1800" height="1125" alt="The room board showing every room and its status."></div><figcaption>Every room and its status. Add new rooms in seconds, even a whole range like 101 to 110.</figcaption></figure>
       <figure class="pane" id="g3" role="tabpanel" style="margin:0"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Guests</span></div><img loading="lazy" src="img/guests.webp" width="1800" height="1125" alt="The guest list with contact details and stays."></div><figcaption>Know your regulars: their stays, spend, likes and notes.</figcaption></figure>
       <figure class="pane" id="g4" role="tabpanel" style="margin:0"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Tables</span></div><img loading="lazy" src="img/tables.webp" width="1800" height="1125" alt="The restaurant tables page."></div><figcaption>Set up your sections and tables, then watch each one from order to bill.</figcaption></figure>
-      <figure class="pane" id="g5" role="tabpanel" style="margin:0"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Reception</span></div><img loading="lazy" src="img/reception.webp" width="1800" height="1125" alt="The reception dashboard."></div><figcaption>The front desk starts the day with what matters: arrivals, departures and rooms to clean.</figcaption></figure>
+      <figure class="pane" id="g5" role="tabpanel" style="margin:0"><div class="browser"><div class="bar"><i></i><i></i><i></i><span>Reception</span></div><img loading="lazy" src="img/reception.webp?v=2" width="1800" height="1125" alt="The RoyalStay dashboard."></div><figcaption>The front desk starts the day with what matters: arrivals, departures and rooms to clean.</figcaption></figure>
     </div>
   </div>
 </section>
+</details>
 
 <!-- ===================================================== Max -->
+<details class="fold"><summary>Meet Max, the assistant</summary>
 <section class="pad max" id="max">
   <div class="wrap max-grid">
     <div class="rv">
@@ -234,7 +241,7 @@
         <div class="mini"><svg><use href="#i-list"/></svg><div><b>Knows your house rules</b><p>Upload your procedures and policies. Max reads them first and answers only what you asked.</p></div></div>
       </div>
     </div>
-    <div class="rv d1">
+    <div class="rv in d1">
       <div class="chat" aria-label="An example conversation with Max">
         <div class="chat-top"><img src="img/logo.png" alt=""><div><b>Max</b><span>AI assistant</span></div></div>
         <div class="msg me">Roberto Van Rensburg just walked in. Book him a Standard room for tonight, check him in and make his invoice.</div>
@@ -251,8 +258,10 @@
     </div>
   </div>
 </section>
+</details>
 
 <!-- ===================================================== departments -->
+<details class="fold"><summary>A screen for each team</summary>
 <section class="pad" id="departments">
   <div class="wrap">
     <div class="sec-head center rv">
@@ -272,8 +281,10 @@
     </div>
   </div>
 </section>
+</details>
 
 <!-- ===================================================== reliability -->
+<details class="fold"><summary>Made for a weak connection</summary>
 <section class="pad" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head center rv">
@@ -289,6 +300,7 @@
     </div>
   </div>
 </section>
+</details>
 
 <!-- ===================================================== get the app -->
 <section class="pad" id="get" style="padding-top:0">
@@ -302,7 +314,7 @@
           <button class="btn primary" type="button" data-install id="installBtn">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v12M7 11l5 5 5-5M4.5 20.5h15"/></svg>
             <span data-install-label>Install the app</span></button>
-          <a class="btn ghost" href="https://royaltystay.abrdns.com/login">Or open it in the browser</a>
+          <a class="btn ghost" href="https://pesanamibia.abrdns.com/royalstay/">Or open it in the browser</a>
         </div>
         <p class="get-status" id="installStatus" role="status" aria-live="polite"></p>
         <p class="fine">It is not on the App Store or Google Play yet. It installs from this page.</p>
@@ -326,6 +338,7 @@
 </section>
 
 <!-- ===================================================== how -->
+<details class="fold"><summary>How you start</summary>
 <section class="pad" id="how" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head center rv">
@@ -339,8 +352,10 @@
     </div>
   </div>
 </section>
+</details>
 
 <!-- ===================================================== trust -->
+<details class="fold"><summary>Who can do what</summary>
 <section class="pad" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head center rv">
@@ -352,11 +367,11 @@
       <div class="t rv d1"><svg><use href="#i-list"/></svg><h3>An audit trail</h3><p>Important actions are recorded with who did them and when, so you can see what happened.</p></div>
       <div class="t rv d2"><svg><use href="#i-shield"/></svg><h3>Approval for removals</h3><p>Deleting important records needs a manager or owner password and a reason.</p></div>
     </div>
-    <p class="legal rv">We are honest about limits: no software can promise to be completely secure. Tax, privacy and records rules, and what your business must keep, are to be confirmed with the relevant legal bodies, authorities and entities of Namibia and with your own accountant. RoyalStay Intelligence is not approved or accredited by any authority.</p>
+    <p class="legal rv">We are honest about limits: no software can promise to be completely secure. Tax, privacy and records rules, and what your business must keep, are to be confirmed with the relevant legal bodies, authorities and entities of Namibia and with your own accountant. RoyalStay Hospitality is not approved or accredited by any authority.</p>
   </div>
 </section>
+</details>
 
-<!-- ===================================================== faq -->
 <section class="pad" id="pricing" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head center rv">
@@ -372,6 +387,8 @@
   </div>
 </section>
 
+<!-- ===================================================== faq -->
+<details class="fold"><summary>Good to know</summary>
 <section class="pad" id="faq" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head center rv">
@@ -391,6 +408,7 @@
     </div>
   </div>
 </section>
+</details>
 
 <!-- ===================================================== call to action -->
 <section class="cta">
@@ -400,8 +418,8 @@
       <h2>Give your team one place to work.</h2>
       <p>Create your account, try the sample rooms, and take your first booking today.</p>
       <div class="hero-actions" style="margin:0">
-        <a class="btn primary" href="https://royaltystay.abrdns.com/register">Create your account</a>
-        <a class="btn ghost" href="https://royaltystay.abrdns.com/login">Sign in</a>
+        <a class="btn primary" href="https://pesanamibia.abrdns.com/royalstay/">Create your account</a>
+        <a class="btn ghost" href="https://pesanamibia.abrdns.com/royalstay/">Sign in</a>
         <button class="btn ghost" type="button" data-install>Install the app</button>
       </div>
     </div>
@@ -413,20 +431,21 @@
   <div class="wrap">
     <div class="foot">
       <div>
-        <a class="brand" href="#top"><img src="img/logo.png" alt="" width="40" height="40"><span>RoyalStay<small>Intelligence</small></span></a>
+        <a class="brand" href="#top"><img src="img/logo.png" alt="" width="40" height="40"><span>RoyalStay<small>Hospitality</small></span></a>
         <p>Your property, running itself. Hospitality management for lodges, guest houses and hotels in Namibia.</p>
       </div>
       <nav aria-label="Footer">
-        <a href="#features">Features</a><a href="#max">Max, the AI</a><a href="#get">Get the app</a><a href="#pricing">Prices</a><a href="#faq">Questions</a>
-        <a href="https://royaltystay.abrdns.com/login">Sign in</a><a href="https://royaltystay.abrdns.com/register">Create account</a>
+        <a href="#features">Features</a><a href="#max">Max, the AI</a><a href="#get">Get the app</a><a href="#faq">Questions</a>
+        <a href="https://pesanamibia.abrdns.com/royalstay/">Sign in</a><a href="https://pesanamibia.abrdns.com/royalstay/">Create account</a>
         <a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
       </nav>
     </div>
-    <div class="copy-line">A product of Mula Pride Technologies. &copy; 2026 RoyalStay Intelligence. All rights reserved. This website and application, including their design, text, code and images, are protected by copyright law. Pictures of the app show fictional sample data.</div>
+    <div class="copy-line">A product of Mula Pride Technologies. &copy; 2026 RoyalStay Hospitality. All rights reserved. This website and application, including their design, text, code and images, are protected by copyright law. Pictures of the app show fictional sample data.</div>
   </div>
 </footer>
 
 <script src="js/site.js"></script>
 <script src="js/demo.js"></script>
+<script>(function(){function o(){var h=location.hash.slice(1),t=h&&document.getElementById(h);if(!t)return;var d=t.closest('details.fold');if(d&&!d.open){d.open=true;t.scrollIntoView();}}addEventListener('hashchange',o);document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(a)setTimeout(o,0)});o();})();</script>
 </body>
 </html>

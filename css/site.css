@@ -392,3 +392,16 @@ footer { border-top: 1px solid var(--line); padding: 56px 0 40px; background: #0
   .dgrid, .posgrid { grid-template-columns: 1fr; }
   .demo-btns { margin-left: 0; width: 100%; } .demo-btns .btn { flex: 1; }
 }
+
+/* pricing */
+.tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 36px; }
+.tier { background: linear-gradient(180deg, var(--panel2), var(--panel)); border: 1px solid var(--line2); border-radius: 22px; padding: 30px; display: flex; flex-direction: column; gap: 8px; }
+.tier.pop { border-color: var(--gold); box-shadow: 0 24px 60px -24px rgb(229 179 42 / .35); }
+.tier h3 { font-size: 22px; font-weight: 800; }
+.tier .tsub { color: #b9c4e3; font-size: 14.5px; min-height: 44px; }
+.tier .tprice { font-size: 50px; font-weight: 800; line-height: 1.05; letter-spacing: -.02em; margin-top: 6px; }
+.tier .tprice small { font-size: 15px; font-weight: 600; color: #b9c4e3; letter-spacing: 0; }
+.tier .tyr { color: var(--gold2); font-weight: 700; font-size: 15px; }
+.tier .tpay { color: #b9c4e3; font-size: 13px; margin-top: auto; padding-top: 10px; }
+.tnote { text-align: center; color: #b9c4e3; margin-top: 22px; }
+@media (max-width: 900px) { .tiers { grid-template-columns: 1fr; } }
